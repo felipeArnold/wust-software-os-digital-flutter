@@ -1,0 +1,5 @@
+package com.wust.wust_os_digital
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
